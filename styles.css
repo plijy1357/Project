@@ -1,0 +1,23 @@
+/* On met les styles pour bonne et mauvaise réponse
+*/
+.faux {
+  color: red;
+}
+
+.vrai {
+  color: green;
+}
+
+/*le setup de l'alert ^qui est mod quand partie gagnée*/
+#alert {
+  display: none;              /* on cache au début */
+  position: fixed;            /* on garde l'emplacement si on scroll la page, obligé de garder */
+  top: 45%;                   
+  left: 50%;                 /*on met au milieu en haut quand il sera affiché*/
+ transform: translate(-50%, -50%); /* garde alerte au centre */
+  background: lightgreen;
+  border: 2px solid black;
+  padding: 50px;
+  font-size: 40px;
+    text-align: center;
+}
